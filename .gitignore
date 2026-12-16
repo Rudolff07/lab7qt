@@ -1,0 +1,12 @@
+build*/
+debug/
+release/
+*.app/
+*.user*
+*.o
+moc_*
+qrc_*
+ui_*
+Makefile*
+.qmake.stash
+session.txt
