@@ -29,7 +29,7 @@ static bool smoke(Workshop &window, const QString &screenshot) {
     QApplication::clipboard()->setText("42");
     key(number,paste.key(),QString(),paste.keyboardModifiers());
     if (number->text()!="1423") return false;
-    QContextMenuEvent menu(QContextMenuEvent::Mouse,QPoint(0,0)); QApplication::sendEvent(number,&menu);
+    QContextMenuEvent menu(QContextMenuEvent::Mouse,QPoint(0,0),QPoint(0,0)); QApplication::sendEvent(number,&menu);
     toggle->setChecked(false); key(number,Qt::Key_A,"a");
     if (!number->text().contains("a")) return false;
     toggle->setChecked(true);
